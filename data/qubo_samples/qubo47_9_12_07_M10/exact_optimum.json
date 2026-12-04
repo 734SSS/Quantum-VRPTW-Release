@@ -1,0 +1,34 @@
+{
+  "energy_metres": "-3627247/50",
+  "energy_units": -7254494,
+  "one_optimal_indices": [
+    0,
+    1,
+    6,
+    8
+  ],
+  "one_optimal_bits_variable_order": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "one_optimal_qiskit_label": "0101000011",
+  "all_optimal_basis_indices": [
+    323
+  ],
+  "all_optimal_qiskit_labels": [
+    "0101000011"
+  ],
+  "degeneracy": 1,
+  "route_valid": true,
+  "before_distance_km": 973.8097,
+  "after_distance_km": 901.26476,
+  "scope": "Local QUBO optimum for this frozen candidate set, not a global VRPTW optimum."
+}

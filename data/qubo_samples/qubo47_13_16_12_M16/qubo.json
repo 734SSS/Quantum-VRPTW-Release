@@ -1,0 +1,318 @@
+{
+  "variable_order": [
+    "move_000",
+    "move_001",
+    "move_002",
+    "move_003",
+    "move_004",
+    "move_005",
+    "move_006",
+    "move_007",
+    "move_008",
+    "move_009",
+    "move_010",
+    "move_011",
+    "move_012",
+    "move_013",
+    "move_014",
+    "move_015"
+  ],
+  "linear": {
+    "move_000": "-888177/20",
+    "move_001": "-3261679/100",
+    "move_002": "-589219/20",
+    "move_003": "-670367/25",
+    "move_004": "-2553739/100",
+    "move_005": "-1159857/50",
+    "move_006": "-1005969/50",
+    "move_007": "-430803/25",
+    "move_008": "-425066/25",
+    "move_009": "-633049/50",
+    "move_010": "-287999/25",
+    "move_011": "-28219/4",
+    "move_012": "-87019/25",
+    "move_013": "-12053/5",
+    "move_014": "-33314/25",
+    "move_015": "-11059/10"
+  },
+  "quadratic": [
+    {
+      "u": "move_000",
+      "v": "move_001",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_000",
+      "v": "move_009",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_000",
+      "v": "move_012",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_000",
+      "v": "move_013",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_000",
+      "v": "move_014",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_000",
+      "v": "move_015",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_001",
+      "v": "move_002",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_001",
+      "v": "move_010",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_001",
+      "v": "move_011",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_001",
+      "v": "move_012",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_001",
+      "v": "move_014",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_001",
+      "v": "move_015",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_002",
+      "v": "move_003",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_002",
+      "v": "move_004",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_002",
+      "v": "move_006",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_002",
+      "v": "move_007",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_002",
+      "v": "move_010",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_002",
+      "v": "move_011",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_002",
+      "v": "move_013",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_003",
+      "v": "move_004",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_003",
+      "v": "move_006",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_003",
+      "v": "move_007",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_003",
+      "v": "move_011",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_003",
+      "v": "move_013",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_003",
+      "v": "move_015",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_004",
+      "v": "move_006",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_004",
+      "v": "move_007",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_004",
+      "v": "move_013",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_005",
+      "v": "move_007",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_005",
+      "v": "move_008",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_005",
+      "v": "move_009",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_005",
+      "v": "move_010",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_005",
+      "v": "move_012",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_006",
+      "v": "move_007",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_006",
+      "v": "move_008",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_006",
+      "v": "move_013",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_006",
+      "v": "move_014",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_007",
+      "v": "move_008",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_007",
+      "v": "move_009",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_007",
+      "v": "move_010",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_007",
+      "v": "move_012",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_007",
+      "v": "move_013",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_008",
+      "v": "move_009",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_008",
+      "v": "move_010",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_008",
+      "v": "move_012",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_008",
+      "v": "move_014",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_009",
+      "v": "move_010",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_009",
+      "v": "move_012",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_009",
+      "v": "move_013",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_010",
+      "v": "move_011",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_010",
+      "v": "move_012",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_011",
+      "v": "move_015",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_012",
+      "v": "move_014",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_012",
+      "v": "move_015",
+      "coefficient": "2220443/50"
+    },
+    {
+      "u": "move_014",
+      "v": "move_015",
+      "coefficient": "2220443/50"
+    }
+  ],
+  "offset": "0",
+  "convention": "Upper-triangular unordered pairs counted ONCE",
+  "units": "metres of local distance-change energy including conflict penalty"
+}

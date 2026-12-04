@@ -1,0 +1,41 @@
+﻿stage,method,actual_producer,scope,distance_km,active_vehicles,validity,approx_assignment_objective,max_single_model_bits,QUBO_QAOA_contribution,note
+2,baseline_v1,OR-Tools RoutingModel,47_customer_route,676.16572,6,valid,,,none,Distance-only reference; global optimum not proven.
+3A,constructive assignment,classical constructive,47_customer_assignment_ONLY,,,onehot_capacity_pairs_only; full_TW_unknown,52.276429,553,BQM encoding; constructive feasible state,
+3A,random/warm SA,simulated annealing,47_customer_assignment_ONLY,,,random invalid; warm no improvement,,553,No reported valid objective improvement,
+3A.1,feasible relocate/swap,separate classical local search,47_customer_assignment_ONLY,,,onehot_capacity_slack_pairs valid; NOT full_TW,13.12729536490062,553,not SA success,
+3B,fixed-assignment OR-Tools / hybrid ordering SA small,classical OR-Tools and separate SA,12_customer_route,502.51298,3,valid,,567,hybrid time externally validated; 567 is full-time small single-model maximum,Same small distance; not 47-customer result.
+3B,best 3A.1 assignment fixed,exact enumeration certificate,47_customer_fixed_assignment,,,infeasible vehicle4: all240 backhaul orders fail,,1471,"Full-time BQM inventory6503 across vehicles, not concurrent qubits",
+4 / 4.1,SA constructor successful recorded run,SA decisions + classical edge checks,47_customer_route,1171.38376,7,valid,,44,22/81 same-state SA decisions above local exact optimum,
+4 / 4.1,exact-matching constructor,classical matching,47_customer_route,1045.03323,7,valid,,0,algebraically same local QUBO; no live BQM on matching path,
+4.2,controlled exact matching 10 runs,classical matching,47_customer_route,1045.03323,7,valid,,0,10/10 valid before repair; same distance,
+4.2,controlled SA before repair,SA constructor,47_customer_route,1076.21321,7,2/10 valid before repair,,46,Best VALID before classical repair; other8 incomplete,
+4.2,SA plus classical repair,SA + classical repair,47_customer_route,913.5801,"5,6,7 across trials",10/10 final valid,,46,best final includes classical repair; not pure SA,"Mean980.674011km; final vehicle field is cohort range, not best-plan count."
+4.3,B_nonoverlap exact,classical candidate generator + exact,47_customer_route,1018.34386,7,valid,,1,SA/exact same final quality,
+4.3,B_nonoverlap sa,classical candidate generator + sa,47_customer_route,1018.34386,7,valid,,1,SA/exact same final quality,
+4.3,C_overlap exact,classical candidate generator + exact,47_customer_route,970.2137,7,valid,,3,SA/exact same final quality,
+4.3,C_overlap sa,classical candidate generator + sa,47_customer_route,970.2137,7,valid,,3,SA/exact same final quality,
+4.3,D_overlap_3passes exact,classical candidate generator + exact,47_customer_route,970.2137,7,valid,,3,SA/exact same final quality,
+4.3,D_overlap_3passes sa,classical candidate generator + sa,47_customer_route,970.2137,7,valid,,3,SA/exact same final quality,
+4.4,expanded move pool + exact/SA,classical generator + exact or SA,47_customer_route,700.04619,6,valid,,10,"large gain mainly expanded generator; max10 corpus, winning cap3",
+4.5,rolling greedy,classical generator + greedy,47_customer_route,699.29658,6,valid,,3,greedy0.74961km better than exact/SA trajectory,
+4.6,boundary/resource best,classical generator + exact selector,47_customer_route,684.40775,6,valid,,16,H3000 cap28; route-level local-candidate optimum only,
+4.7,H1500_cap3_exact,same classical pool + exact,47_customer_route,700.04619,6,3/3 valid,,3,matched 2x2 factors; same sequence repeated within cell,mean_seconds=6.251402433340748; decision_calls_total=54
+4.7,H1500_cap3_greedy,same classical pool + greedy,47_customer_route,699.29658,6,3/3 valid,,3,matched 2x2 factors; same sequence repeated within cell,mean_seconds=8.163899733296907; decision_calls_total=75
+4.7,H1500_cap28_exact,same classical pool + exact,47_customer_route,700.37075,6,3/3 valid,,10,matched 2x2 factors; same sequence repeated within cell,mean_seconds=8.70891649990032; decision_calls_total=69
+4.7,H1500_cap28_greedy,same classical pool + greedy,47_customer_route,699.29658,6,3/3 valid,,14,matched 2x2 factors; same sequence repeated within cell,mean_seconds=9.189696966748064; decision_calls_total=75
+4.7,H3000_cap3_exact,same classical pool + exact,47_customer_route,706.97753,6,3/3 valid,,3,matched 2x2 factors; same sequence repeated within cell,mean_seconds=6.2635305667451275; decision_calls_total=54
+4.7,H3000_cap3_greedy,same classical pool + greedy,47_customer_route,703.731,6,3/3 valid,,3,matched 2x2 factors; same sequence repeated within cell,mean_seconds=5.790413166784371; decision_calls_total=78
+4.7,H3000_cap28_exact,same classical pool + exact,47_customer_route,684.40775,6,3/3 valid,,16,matched 2x2 factors; same sequence repeated within cell,mean_seconds=7.4880084999992205; decision_calls_total=63
+4.7,H3000_cap28_greedy,same classical pool + greedy,47_customer_route,703.731,6,3/3 valid,,16,matched 2x2 factors; same sequence repeated within cell,mean_seconds=7.2979548999574035; decision_calls_total=78
+4.8,626 static records / 12 frozen QUBOs,exact + SA + Aer QAOA,local_QUBO_ONLY,,,626 completed; convergence separate,,16,248 trainings +342 fixed-angle QAOA +36 classical controls,
+4.8,QAOA route integration p=1,Aer QAOA + classical sampled-valid filter,47_customer_route,684.40775,6,valid,,16,21 QAOA calls each;0 fallback; same best distance as exact,Not real quantum hardware; final result is filtered hybrid.
+4.8,QAOA route integration p=2,Aer QAOA + classical sampled-valid filter,47_customer_route,684.40775,6,valid,,16,21 QAOA calls each;0 fallback; same best distance as exact,Not real quantum hardware; final result is filtered hybrid.
+4.8,QAOA route integration p=3,Aer QAOA + classical sampled-valid filter,47_customer_route,684.40775,6,valid,,16,21 QAOA calls each;0 fallback; same best distance as exact,Not real quantum hardware; final result is filtered hybrid.
+4.9,max7 best,OR-Tools RoutingModel,47_customer_route,668.47715,5,valid,,,none,PARALLEL_CHEAPEST_INSERTION; budget=900; trial=A_max7_PCI_cold_900s
+4.9,exact7 best,OR-Tools RoutingModel,47_customer_route,681.44258,7,valid,,,none,PARALLEL_CHEAPEST_INSERTION; budget=300; trial=W_exact7_PCI_split_300s
+4.9,max6 best,OR-Tools RoutingModel,47_customer_route,668.47715,5,valid,,,none,PARALLEL_CHEAPEST_INSERTION; budget=900; trial=D_max6_PCI_cold_900s
+5.0,direct route elimination exact5 control,classical beam repair/polish,47_customer_route,702.2631,5,valid,,,valid but worse; rejected from distance-only main plan,
+5.0,compound repair + rolling greedy,classical compound repair + greedy RH,47_customer_route,683.5206,6,valid,,,QUBO common-pool postselection not candidate generation; route reopened,
+5.0 / 4.9,separate free-reassignment control,OR-Tools classical replanning,47_customer_route,673.64048,5,valid,,,NOT Rolling Horizon; not input to5.1,
+5.1,integrated final,classical global destroy-and-repair,47_customer_route,682.21918,5,valid,,0,WINNING RUN RH calls0; QUBO gain0km,18global trials;2 strictly shorter five-vehicle plans; all candidates validated.
+5.2 / review,independent original-CSV audit,standalone stdlib validator,47_customer_route,682.21918,5,valid,,0,no optimization; no quantum calls,47 unique customers;0 violations; original alignment verified.

@@ -1,0 +1,4 @@
+﻿p,status,end_km,vehicles,valid,timeout,QAOA_calls,fallback_count,fallback_reasons,objective_evaluations,seconds,M_max,M_mean,accepted_moves,peak_RSS_MiB,engine_total_seconds,measured_shots,invalid_shots_filtered,sampled_local_optimum_calls
+1,completed,684.40775,6,True,False,21,0,{},648,13.783239400014281,16,3.7142857142857144,38,166.97265625,13.699972699861974,86016,22541,21
+2,completed,684.40775,6,True,False,21,0,{},1398,25.352812999859452,16,3.7142857142857144,38,166.75390625,25.159774499945343,86016,15608,21
+3,completed,684.40775,6,True,False,21,0,{},1506,31.494227200048044,16,3.7142857142857144,38,167.33203125,31.319776700111106,86016,16248,21

@@ -1,0 +1,31 @@
+{
+  "variable_order": [
+    "move_000",
+    "move_001",
+    "move_002"
+  ],
+  "h": [
+    "1005969/100",
+    "249193/25",
+    "1333457/200"
+  ],
+  "J": [],
+  "identity_shift": "-5338939/200",
+  "identity_in_operator_default": false,
+  "energy_identity": "E_QUBO(x) = identity_shift + <x|H_without_identity|x>",
+  "mapping": "x_i=(1-Z_i)/2; qubit i = variable_order[i]; Qiskit string x[n-1]...x[0]",
+  "pauli_terms_without_identity": [
+    {
+      "pauli": "IIZ",
+      "coefficient": "1005969/100"
+    },
+    {
+      "pauli": "IZI",
+      "coefficient": "249193/25"
+    },
+    {
+      "pauli": "ZII",
+      "coefficient": "1333457/200"
+    }
+  ]
+}

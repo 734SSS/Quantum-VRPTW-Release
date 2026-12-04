@@ -1,0 +1,37 @@
+[
+  {
+    "command": "qubo-demo",
+    "exit_code": 0,
+    "seconds": 0.6339604998938739,
+    "passed": true,
+    "error": null
+  },
+  {
+    "command": "qaoa-demo",
+    "exit_code": 0,
+    "seconds": 1.7055639000609517,
+    "passed": true,
+    "error": null
+  },
+  {
+    "command": "rolling-demo",
+    "exit_code": 0,
+    "seconds": 0.9922656000126153,
+    "passed": true,
+    "error": null
+  },
+  {
+    "command": "assignment-demo",
+    "exit_code": 0,
+    "seconds": 0.588388699805364,
+    "passed": true,
+    "error": null
+  },
+  {
+    "command": "ordering-demo",
+    "exit_code": 0,
+    "seconds": 0.514720399864018,
+    "passed": true,
+    "error": null
+  }
+]

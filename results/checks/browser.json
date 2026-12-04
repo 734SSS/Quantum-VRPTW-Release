@@ -1,0 +1,8 @@
+{
+  "opened_in_real_browser": true,
+  "url": "http://127.0.0.1:8502",
+  "independent_verify_button_passed": true,
+  "real_qubo_button_passed": true,
+  "screenshots_in_upload": false,
+  "recorded_runtime_outputs_in_upload": false
+}

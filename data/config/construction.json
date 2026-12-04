@@ -1,0 +1,18 @@
+{
+  "horizon_seconds": 1500,
+  "seeds": [42, 43],
+  "small_ids": [1,2,3,4,5,6,7,8,13,18,28,29],
+  "methods": ["qubo_sa", "exact_matching"],
+  "variants": ["basic", "lookahead"],
+  "weights": {
+    "basic": {"distance":1.0,"urgency":0.3,"waiting":0.15,"future":0.0,"pickup":0.0},
+    "lookahead": {"distance":1.0,"urgency":2.0,"waiting":0.1,"future":1.5,"pickup":0.5}
+  },
+  "sa_reads":16,
+  "sa_sweeps":1000,
+  "sa_retries":2,
+  "trial_seconds":20,
+  "repair_seconds":4,
+  "repair_restarts":12,
+  "external_suite_seconds":240
+}

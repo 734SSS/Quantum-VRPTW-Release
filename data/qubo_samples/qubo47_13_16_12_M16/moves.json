@@ -1,0 +1,699 @@
+[
+  {
+    "index": 0,
+    "variable": "move_000",
+    "move": {
+      "kind": "segment_exchange",
+      "description": {
+        "vehicles": [
+          1,
+          2
+        ],
+        "cuts": [
+          0,
+          1,
+          0,
+          3
+        ],
+        "customers": [
+          [
+            43
+          ],
+          [
+            23,
+            26,
+            24
+          ]
+        ]
+      },
+      "mask": 6,
+      "delta_units": -4440885,
+      "patch": {
+        "1": [
+          23,
+          26,
+          24,
+          21,
+          20,
+          25,
+          22,
+          27,
+          28,
+          29
+        ],
+        "2": [
+          43,
+          41,
+          42,
+          15,
+          16,
+          47
+        ]
+      },
+      "regions": [
+        100,
+        200,
+        201
+      ]
+    }
+  },
+  {
+    "index": 1,
+    "variable": "move_001",
+    "move": {
+      "kind": "relocate",
+      "description": {
+        "customer": 14,
+        "source": 5,
+        "p": 0,
+        "target": 2,
+        "q": 7
+      },
+      "mask": 36,
+      "delta_units": -3261679,
+      "patch": {
+        "5": [
+          1,
+          2,
+          44,
+          34,
+          17
+        ],
+        "2": [
+          23,
+          26,
+          24,
+          41,
+          42,
+          15,
+          16,
+          14,
+          47
+        ]
+      },
+      "regions": [
+        202,
+        500
+      ]
+    }
+  },
+  {
+    "index": 2,
+    "variable": "move_002",
+    "move": {
+      "kind": "relocate",
+      "description": {
+        "customer": 14,
+        "source": 5,
+        "p": 0,
+        "target": 0,
+        "q": 11
+      },
+      "mask": 33,
+      "delta_units": -2946095,
+      "patch": {
+        "5": [
+          1,
+          2,
+          44,
+          34,
+          17
+        ],
+        "0": [
+          33,
+          3,
+          4,
+          5,
+          7,
+          10,
+          8,
+          6,
+          9,
+          11,
+          12,
+          14,
+          35
+        ]
+      },
+      "regions": [
+        3,
+        500
+      ]
+    }
+  },
+  {
+    "index": 3,
+    "variable": "move_003",
+    "move": {
+      "kind": "relocate",
+      "description": {
+        "customer": 33,
+        "source": 0,
+        "p": 0,
+        "target": 3,
+        "q": 1
+      },
+      "mask": 9,
+      "delta_units": -2681468,
+      "patch": {
+        "0": [
+          3,
+          4,
+          5,
+          7,
+          10,
+          8,
+          6,
+          9,
+          11,
+          12,
+          35
+        ],
+        "3": [
+          32,
+          33,
+          36,
+          18,
+          40
+        ]
+      },
+      "regions": [
+        0,
+        300
+      ]
+    }
+  },
+  {
+    "index": 4,
+    "variable": "move_004",
+    "move": {
+      "kind": "relocate",
+      "description": {
+        "customer": 33,
+        "source": 0,
+        "p": 0,
+        "target": 0,
+        "q": 11
+      },
+      "mask": 1,
+      "delta_units": -2553739,
+      "patch": {
+        "0": [
+          3,
+          4,
+          5,
+          7,
+          10,
+          8,
+          6,
+          9,
+          11,
+          12,
+          35,
+          33
+        ]
+      },
+      "regions": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "index": 5,
+    "variable": "move_005",
+    "move": {
+      "kind": "2opt",
+      "description": {
+        "vehicle": 6,
+        "a": 0,
+        "b": 2,
+        "customers": [
+          45,
+          46
+        ]
+      },
+      "mask": 64,
+      "delta_units": -2319714,
+      "patch": {
+        "6": [
+          46,
+          45,
+          39,
+          30
+        ]
+      },
+      "regions": [
+        600
+      ]
+    }
+  },
+  {
+    "index": 6,
+    "variable": "move_006",
+    "move": {
+      "kind": "relocate",
+      "description": {
+        "customer": 33,
+        "source": 0,
+        "p": 0,
+        "target": 4,
+        "q": 0
+      },
+      "mask": 17,
+      "delta_units": -2011938,
+      "patch": {
+        "0": [
+          3,
+          4,
+          5,
+          7,
+          10,
+          8,
+          6,
+          9,
+          11,
+          12,
+          35
+        ],
+        "4": [
+          33,
+          31,
+          37,
+          38,
+          13,
+          19
+        ]
+      },
+      "regions": [
+        0,
+        400
+      ]
+    }
+  },
+  {
+    "index": 7,
+    "variable": "move_007",
+    "move": {
+      "kind": "block_relocate",
+      "description": {
+        "source": 6,
+        "a": 0,
+        "b": 2,
+        "target": 0,
+        "q": 12,
+        "customers": [
+          45,
+          46
+        ]
+      },
+      "mask": 65,
+      "delta_units": -1723212,
+      "patch": {
+        "6": [
+          39,
+          30
+        ],
+        "0": [
+          33,
+          3,
+          4,
+          5,
+          7,
+          10,
+          8,
+          6,
+          9,
+          11,
+          12,
+          35,
+          45,
+          46
+        ]
+      },
+      "regions": [
+        3,
+        600
+      ]
+    }
+  },
+  {
+    "index": 8,
+    "variable": "move_008",
+    "move": {
+      "kind": "block_relocate",
+      "description": {
+        "source": 6,
+        "a": 0,
+        "b": 2,
+        "target": 4,
+        "q": 5,
+        "customers": [
+          45,
+          46
+        ]
+      },
+      "mask": 80,
+      "delta_units": -1700264,
+      "patch": {
+        "6": [
+          39,
+          30
+        ],
+        "4": [
+          31,
+          37,
+          38,
+          13,
+          19,
+          45,
+          46
+        ]
+      },
+      "regions": [
+        401,
+        600
+      ]
+    }
+  },
+  {
+    "index": 9,
+    "variable": "move_009",
+    "move": {
+      "kind": "tail_exchange",
+      "description": {
+        "vehicles": [
+          1,
+          6
+        ],
+        "cuts": [
+          8,
+          1
+        ]
+      },
+      "mask": 66,
+      "delta_units": -1266098,
+      "patch": {
+        "1": [
+          43,
+          21,
+          20,
+          25,
+          22,
+          27,
+          28,
+          29,
+          46,
+          39,
+          30
+        ],
+        "6": [
+          45
+        ]
+      },
+      "regions": [
+        102,
+        600,
+        601
+      ]
+    }
+  },
+  {
+    "index": 10,
+    "variable": "move_010",
+    "move": {
+      "kind": "segment_exchange",
+      "description": {
+        "vehicles": [
+          5,
+          6
+        ],
+        "cuts": [
+          5,
+          6,
+          0,
+          2
+        ],
+        "customers": [
+          [
+            17
+          ],
+          [
+            45,
+            46
+          ]
+        ]
+      },
+      "mask": 96,
+      "delta_units": -1151996,
+      "patch": {
+        "5": [
+          14,
+          1,
+          2,
+          44,
+          34,
+          45,
+          46
+        ],
+        "6": [
+          17,
+          39,
+          30
+        ]
+      },
+      "regions": [
+        501,
+        600
+      ]
+    }
+  },
+  {
+    "index": 11,
+    "variable": "move_011",
+    "move": {
+      "kind": "relocate",
+      "description": {
+        "customer": 14,
+        "source": 5,
+        "p": 0,
+        "target": 3,
+        "q": 0
+      },
+      "mask": 40,
+      "delta_units": -705475,
+      "patch": {
+        "5": [
+          1,
+          2,
+          44,
+          34,
+          17
+        ],
+        "3": [
+          14,
+          32,
+          36,
+          18,
+          40
+        ]
+      },
+      "regions": [
+        300,
+        500
+      ]
+    }
+  },
+  {
+    "index": 12,
+    "variable": "move_012",
+    "move": {
+      "kind": "block_relocate",
+      "description": {
+        "source": 2,
+        "a": 0,
+        "b": 3,
+        "target": 6,
+        "q": 0,
+        "customers": [
+          23,
+          26,
+          24
+        ]
+      },
+      "mask": 68,
+      "delta_units": -348076,
+      "patch": {
+        "2": [
+          41,
+          42,
+          15,
+          16,
+          47
+        ],
+        "6": [
+          23,
+          26,
+          24,
+          45,
+          46,
+          39,
+          30
+        ]
+      },
+      "regions": [
+        200,
+        201,
+        600
+      ]
+    }
+  },
+  {
+    "index": 13,
+    "variable": "move_013",
+    "move": {
+      "kind": "relocate",
+      "description": {
+        "customer": 43,
+        "source": 1,
+        "p": 0,
+        "target": 0,
+        "q": 12
+      },
+      "mask": 3,
+      "delta_units": -241060,
+      "patch": {
+        "1": [
+          21,
+          20,
+          25,
+          22,
+          27,
+          28,
+          29
+        ],
+        "0": [
+          33,
+          3,
+          4,
+          5,
+          7,
+          10,
+          8,
+          6,
+          9,
+          11,
+          12,
+          35,
+          43
+        ]
+      },
+      "regions": [
+        3,
+        100
+      ]
+    }
+  },
+  {
+    "index": 14,
+    "variable": "move_014",
+    "move": {
+      "kind": "segment_exchange",
+      "description": {
+        "vehicles": [
+          2,
+          4
+        ],
+        "cuts": [
+          4,
+          7,
+          0,
+          3
+        ],
+        "customers": [
+          [
+            42,
+            15,
+            16
+          ],
+          [
+            31,
+            37,
+            38
+          ]
+        ]
+      },
+      "mask": 20,
+      "delta_units": -133256,
+      "patch": {
+        "2": [
+          23,
+          26,
+          24,
+          41,
+          31,
+          37,
+          38,
+          47
+        ],
+        "4": [
+          42,
+          15,
+          16,
+          13,
+          19
+        ]
+      },
+      "regions": [
+        201,
+        202,
+        400,
+        401
+      ]
+    }
+  },
+  {
+    "index": 15,
+    "variable": "move_015",
+    "move": {
+      "kind": "block_relocate",
+      "description": {
+        "source": 2,
+        "a": 0,
+        "b": 3,
+        "target": 3,
+        "q": 0,
+        "customers": [
+          23,
+          26,
+          24
+        ]
+      },
+      "mask": 12,
+      "delta_units": -110590,
+      "patch": {
+        "2": [
+          41,
+          42,
+          15,
+          16,
+          47
+        ],
+        "3": [
+          23,
+          26,
+          24,
+          32,
+          36,
+          18,
+          40
+        ]
+      },
+      "regions": [
+        200,
+        201,
+        300
+      ]
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "command": "verify",
+    "passed": true,
+    "original_directories_blocked": true,
+    "original_release_directory_blocked": true,
+    "external_network_blocked": true
+  },
+  {
+    "command": "qubo-demo",
+    "passed": true,
+    "original_directories_blocked": true,
+    "original_release_directory_blocked": true,
+    "external_network_blocked": true
+  },
+  {
+    "command": "qaoa-demo",
+    "passed": true,
+    "original_directories_blocked": true,
+    "original_release_directory_blocked": true,
+    "external_network_blocked": true
+  },
+  {
+    "command": "dashboard",
+    "passed": true,
+    "original_directories_blocked": true,
+    "original_release_directory_blocked": true,
+    "external_network_blocked": true
+  }
+]

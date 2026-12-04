@@ -1,0 +1,65 @@
+{
+  "variable_order": [
+    "move_000",
+    "move_001",
+    "move_002",
+    "move_003"
+  ],
+  "h": [
+    "2011937/400",
+    "-1130351/200",
+    "-1439191/400",
+    "-1878683/200"
+  ],
+  "J": [
+    {
+      "i": 0,
+      "j": 3,
+      "coefficient": "2011939/400"
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "coefficient": "2011939/400"
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "coefficient": "2011939/400"
+    }
+  ],
+  "identity_shift": "-118099/80",
+  "identity_in_operator_default": false,
+  "energy_identity": "E_QUBO(x) = identity_shift + <x|H_without_identity|x>",
+  "mapping": "x_i=(1-Z_i)/2; qubit i = variable_order[i]; Qiskit string x[n-1]...x[0]",
+  "pauli_terms_without_identity": [
+    {
+      "pauli": "IIIZ",
+      "coefficient": "2011937/400"
+    },
+    {
+      "pauli": "IIZI",
+      "coefficient": "-1130351/200"
+    },
+    {
+      "pauli": "IZII",
+      "coefficient": "-1439191/400"
+    },
+    {
+      "pauli": "ZIII",
+      "coefficient": "-1878683/200"
+    },
+    {
+      "pauli": "ZIIZ",
+      "coefficient": "2011939/400"
+    },
+    {
+      "pauli": "IZZI",
+      "coefficient": "2011939/400"
+    },
+    {
+      "pauli": "ZIZI",
+      "coefficient": "2011939/400"
+    }
+  ]
+}

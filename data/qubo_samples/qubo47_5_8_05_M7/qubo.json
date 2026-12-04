@@ -1,0 +1,130 @@
+{
+  "variable_order": [
+    "move_000",
+    "move_001",
+    "move_002",
+    "move_003",
+    "move_004",
+    "move_005",
+    "move_006"
+  ],
+  "linear": {
+    "move_000": "-3655009/100",
+    "move_001": "-2427871/100",
+    "move_002": "-2426577/100",
+    "move_003": "-1159857/50",
+    "move_004": "-2289343/100",
+    "move_005": "-1144671/50",
+    "move_006": "-569787/25"
+  },
+  "quadratic": [
+    {
+      "u": "move_000",
+      "v": "move_001",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_000",
+      "v": "move_002",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_000",
+      "v": "move_003",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_000",
+      "v": "move_004",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_000",
+      "v": "move_005",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_000",
+      "v": "move_006",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_001",
+      "v": "move_002",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_001",
+      "v": "move_003",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_001",
+      "v": "move_004",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_001",
+      "v": "move_005",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_001",
+      "v": "move_006",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_002",
+      "v": "move_003",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_002",
+      "v": "move_004",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_002",
+      "v": "move_005",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_002",
+      "v": "move_006",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_003",
+      "v": "move_004",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_003",
+      "v": "move_005",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_003",
+      "v": "move_006",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_004",
+      "v": "move_005",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_004",
+      "v": "move_006",
+      "coefficient": "365501/10"
+    },
+    {
+      "u": "move_005",
+      "v": "move_006",
+      "coefficient": "365501/10"
+    }
+  ],
+  "offset": "0",
+  "convention": "Upper-triangular unordered pairs counted ONCE",
+  "units": "metres of local distance-change energy including conflict penalty"
+}

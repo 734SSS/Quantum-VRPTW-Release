@@ -1,0 +1,6 @@
+﻿vehicle,customers,delivery,pickup,initial_delivery_lbs,return_pickup_lbs,peak_lbs,capacity_pass,return_time,return_before_16,distance_km
+0,6,3,3,9473,14085,14085,True,15:35:49.93,True,48.47072
+1,6,5,1,19701,33435,33435,True,15:56:07.02,True,154.6083
+2,14,12,2,16271,32712,32712,True,15:45:03.47,True,188.48044
+3,11,8,3,27958,12270,27958,True,14:14:14.11,True,112.12264
+5,10,5,5,14344,26372,26372,True,15:56:51.53,True,178.53708

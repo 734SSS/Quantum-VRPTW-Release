@@ -1,0 +1,93 @@
+[
+  {
+    "question": "VRPTW nedir?",
+    "short": "Kapasite ve bireysel zaman pencereleri altında müşterileri ziyaret edip depoya dönen araç rotalarını bulma problemidir.",
+    "detail": "Bu projede 33 delivery ve 14 pickup vardır. En fazla 7 araç, araç başına 37.000 lbs ve 08.00–16.00 vardiyası kullanılır. Her müşteri tam bir kez ziyaret edilir; delivery müşterileri pickup müşterilerinden önce gelir.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "Neden QUBO kullandık?",
+    "short": "Gerçek rota kararlarını kuantum yöntemleriyle de incelenebilen ikili alt problemlere dönüştürmek için.",
+    "detail": "OR-Tools’u bırakmadım; fiziksel kısıtları olan güçlü klasik referans olarak kullandım. QUBO’yu, gerçek rota kararlarını kuantum yöntemlerinin işleyebileceği küçük alt problemlere ayırmanın mümkün olup olmadığını araştırmak için ekledim. Bu veri setinde en iyi mesafe OR-Tools’tadır. Amaç “QUBO mutlaka daha iyi” sonucunu doğrulamak değil, nerede zorlandığını ve katkısının sınırını ölçmekti.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "Geleneksel atama–sıralama neden zorlandı?",
+    "short": "553 bitlik atamada ceza bariyerleri; sıralamada ise zaman değişkenleri ve sabit atama kısıtları sorun oluşturdu.",
+    "detail": "Atama amacı yalnız coğrafi bir yaklaşıktır. En iyi atamanın bir araç grubundaki 240 backhaul sırasının tümü zaman açısından uygunsuz bulundu. Tam zaman sıralamasının en büyük tek modeli 1471 bittir.\n\nOne-hot ve kapasite eşitlikleri müşteriyi taşımak için çoklu bit değişimi gerektiriyor. Tek bit çevirmekA+Bq²ölçeğinde enerji bariyeri oluşturabiliyor. Kapasite slack bitlerinin büyük ağırlıkları ve kayan nokta iptali de etkili. Ayrı geçerli taşıma/takas araması bu bariyeri tam atama ve slack güncellemesiyle aşabildi; bunu SA başarısı saymıyorum.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "Rolling Horizon neden geliştirildi?",
+    "short": "Tüm büyük problemi tek QUBO yapmak yerine zaman bölgelerinde küçük ve doğrulanabilir hareket seçimleri oluşturmak için.",
+    "detail": "İlk iyileştirme deneyinde örtüşme 1018,34386 km’den 970,21370 km’ye ek kazanç sağladı. All-active kontrolünde aynı 700,04619 km daha az aday üretimiyle ve daha kısa kayıtlı sürede elde edildi. Ancak final 5.1 kazananında RH katkısı 0 km ve 0 QUBO çağrısıdır. Önceki yerel arama katkısı ile final araç azaltma başarısını birbirine yazmıyorum.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "Senin önerdiğin sistemin farkı ne?",
+    "short": "Projeye ait katkı, zaman bölgesindeki uygun rota hareketlerini küçük çatışma QUBO’suyla seçip tam rota doğrulamasıyla birleştiren entegrasyondur.",
+    "detail": "Projeye ait entegrasyon, zaman bölgesinden uygun rota hareketi üretmek, rota çatışma grafiğinde küçük QUBO ile seçmek ve tam doğrulamaktır. Relocate,2-opt, LNS, QUBO ve QAOA bilinen bileşenlerdir. Literatür taraması benzer ayrıştırmalar gösteriyor; ilk veya benzersiz olduğuna dair kanıt yok. Makale için en yakın yöntemlerle açık fark tablosu ve aynı bütçeli deneyler gerekir.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "Zaman pencereleri çakışınca ne oluyor?",
+    "short": "Çakışma tek başına ihlal değildir. Seyahat, hizmet ve gerekirse bekleme ile her hizmet başlangıcı kendi penceresinde olmalıdır.",
+    "detail": "İzin verilen zaman aralıklarının çakışması normaldir; iki müşterinin aynı anda servis alması zorunlu değildir. Rota sırası, seyahat ve hizmet süreleri kullanılarak en erken başlangıçlar hesaplanır; erken varışta beklenir. Her hizmet başlangıcı kendi Arr–Due içinde kalmalı, dönüş 16.00’yı geçmemelidir. Geçerli sıralama yoksa müşteriyi sessizce çıkarmıyoruz.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "QUBO matematiksel olarak nasıl oluşturuluyor?",
+    "short": "İyileştirme modelinde her bit hazır bir rota hareketidir: gerçek mesafe değişimleri lineer, çakışan hareketler karesel ceza olur.",
+    "detail": "E(z)=c+Σᵢ Δdᵢ zᵢ+Σᵢⱼ Pᵢⱼ zᵢzⱼ. Aynı araca dokunan hareketler güvenli biçimde çatışmalı sayılır. Ayrı araç kümelerinde yamalar bağımsızdır.\n\nHer hareket tam rota yamasıdır. Farklı araç kümelerine dokunan yamalar bağımsız olduğundan gerçek mesafe farkları toplanabilir; ortak aracı olanlar çatışır. Seçim geçici plan üzerinde birlikte uygulanır, tam doğrulama ve gerçek toplam yeniden hesaplaması yapılır. Bağımsız olmayan iki hareketin kazancını basit toplama varsayımıyla kabul etmiyoruz.\n\nBu enerji, yerel hareket havuzunu değerlendirir; bütün VRPTW için küresel optimum kanıtı değildir.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "QAOA gerçekten çalıştırıldı mı?",
+    "short": "Evet; Qiskit Aer CPU simülasyonlarında p=1, 2, 3 çalıştırıldı. Gerçek kuantum donanımı kullanılmadı.",
+    "detail": "626 statik kayıt: 248 QAOA eğitim kaydı, 342 sabit açı değerlendirmesi ve 36 klasik kontroldür. Hepsi bağımsız QAOA optimizasyonu değildir.\n\nHayır. QiskitAer CPU simülasyonları kullandım; klasik exact ile aynı küçük QUBO amaçlarını değerlendirdim. Filtreli rota entegrasyonu 684,40775 km’de exacti eşitledi, geçmedi. Hazırlık, optimizer, shots, filtre ve doğrulama maliyetleri de vardır. Gerçek donanım veya uçtan uca hızlanma deneyi olmadığı için kuantum üstünlüğü iddiası savunulamaz.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "QAOA klasik yöntemden daha mı iyi?",
+    "short": "Bu deneylerde üstünlük gösterilmedi. Klasik geçerlilik filtreli rota entegrasyonu exact seçiciyi eşitledi.",
+    "detail": "Hayır. QiskitAer CPU simülasyonları kullandım; klasik exact ile aynı küçük QUBO amaçlarını değerlendirdim. Filtreli rota entegrasyonu 684,40775 km’de exacti eşitledi, geçmedi. Hazırlık, optimizer, shots, filtre ve doğrulama maliyetleri de vardır. Gerçek donanım veya uçtan uca hızlanma deneyi olmadığı için kuantum üstünlüğü iddiası savunulamaz.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "OR-Tools neden daha iyi mesafe buldu?",
+    "short": "OR-Tools daha geniş rota araması yaparken küçük pencere QUBO’su yalnız üretilen yerel hareketlerden seçim yapar; kesin nedensel üstünlük deneyi yapılmadı.",
+    "detail": "OR-Tools 668,47715 km / 5 araç; final klasik global yeniden atama 682,21918 km / 5 araçtır. Arama bütçeleri ve kapsamları farklıdır. Küçük modelin kesin optimumu nihai filonun en kısa rotası demek değildir.\n\nDar ufuk, cap ve güvenli çatışma filtresi bazı birleşik hareketleri dışarıda bırakır. Aynı rotadaki iki hareket birlikte uygun olsa bile mevcut güvenli model bunları çatışmalı sayabilir. Gelecek pencereler amaçta yoktur. Ayrıca 7 araç maskeliDP 128 durumla bu alt problemleri klasik olarak kolay çözebilir; küçük bit sayısı üstünlük fırsatını da azaltıyor.\n\nKanıtımız yok.676,16572 km’den 668,47715 km’ye iyileşmesi ilk sonucun optimum olmadığını gösterir. Yeni 668,47715 için de sert alt sınırla eşitlik veya matematiksel ispat sunulmadı. Doğru ifade bulunan en iyi klasik referans çözümdür. Yalnız solverstatussuccess demek optimum demek değildir.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "Final beş araçlık planı hangi algoritma üretti?",
+    "short": "Klasik global destroy-and-repair: 682,21918 km. Kazanan koşuda RH QUBO çağrısı 0, ek RH kazancı 0 km.",
+    "detail": "682,21918 km/5 aracı klasik global destroy-and-repair üretti; kazanan donor 4/seed 42 koşusudur. Sonraki RH çağrı sayısı 0 ve ek kazanç 0 km. Adında entegre sistem geçmesi her bileşenin kazanan plana katkı verdiği anlamına gelmez. Raporun ve sunumun bütün sonuç tablolarında bu atıf korunmuştur.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "Sistem gerçekten bütün kısıtlara uyuyor mu?",
+    "short": "Kayıtlı final raporda 47 müşteri ve 5 araç için ihlal yoktur. Canlı doğrulama düğmesi bunu ham CSV ile yeniden kontrol eder.",
+    "detail": "Bağımsız doğrulayıcı müşteri tekilliğini, ilk delivery yükünü, her ziyaret sonrası yükü, zaman çizelgesini, Arr–Due hizmet başlangıcını, backhaul sırasını ve 16.00 dönüşünü baştan hesaplar.\n\nHayır. Delivery depodan yüklenir, rota boyunca azalır; sonra pickup yükü artar. Delivery-before-pickup varsa tepe=max(Dtoplamı, Ptoplamı)dır. Bağımsız doğrulayıcı başlangıç yükü ve her ziyaret öncesi/sonrası yükü yine tek tek hesapladı. Bir rotanın delivery+pickup toplamı 37000 i aşabilir ve fiziksel olarak geçerli olabilir.\n\nBu projede hizmet başlangıcını sınırlar. Erken varışta bekleme yapılır; hizmet bitişi Due’dan sonra olabilir. Bunun yanında vardiya ve depoya dönüş 16.00 sınırı korunur. Sunum çizelgesinde renkli hizmet çubuğunun gri pencereyi aşması bu nedenle tek başına ihlal değildir. Semantiği başka çalışmayla karşılaştırırken eşitlemek gerekir.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  },
+  {
+    "question": "Çalışmanın bilimsel katkısı nedir?",
+    "short": "Denetlenebilir gerçek QUBO örnekleri, kontrollü klasik/SA/QAOA karşılaştırması, kaynak analizi ve bağımsız fiziksel doğrulamadır.",
+    "detail": "Araştırma yalnız rekor mesafe üretmek değildir. Büyük atama modelindeki ceza bariyerini, zaman sıralamasındaki büyümeyi ve gerçek küçük modellerde QAOA başarısızlık/başarı olasılıklarını ölçtüm. Denetlenebilir modeller, aynı-durum kontrolleri ve bağımsız doğrulama bitirme projesinin somut çıktılarıdır. Bunları kuantum üstünlüğü diye sunmadan, olumsuz bulgularla birlikte açıklayabiliyorum.",
+    "source": "README.md; results/summary/methods.csv; src/quantum_vrptw/",
+    "evidence": "results/summary/model_resources.csv; data/config/algorithm_parameters.json"
+  }
+]

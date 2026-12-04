@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "roots": {
+    "original": {
+      "before_files": 62096,
+      "after_files": 62096,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "passed": true
+    },
+    "organized": {
+      "before_files": 13889,
+      "after_files": 13889,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "passed": true
+    }
+  },
+  "seconds": 41.891345699783415
+}

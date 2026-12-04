@@ -1,0 +1,6 @@
+{
+  "finite_shot_SPSA_p2_passed": true,
+  "training_shots": 128,
+  "maxeval": 12,
+  "pinned_data_download_three_SHA_checks_passed": true
+}

@@ -1,0 +1,2 @@
+# Keep exact CSV/source bytes and SHA-256 checks stable on Windows/Linux.
+* -text

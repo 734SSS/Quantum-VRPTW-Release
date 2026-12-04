@@ -1,0 +1,284 @@
+{
+  "variable_order": [
+    "move_000",
+    "move_001",
+    "move_002",
+    "move_003",
+    "move_004",
+    "move_005",
+    "move_006",
+    "move_007",
+    "move_008"
+  ],
+  "h": [
+    "-4568763/100",
+    "-9512163/200",
+    "-5182979/100",
+    "-2161329/50",
+    "-1084461/25",
+    "-4342941/100",
+    "-61756/25",
+    "-410839/25",
+    "-10905121/200"
+  ],
+  "J": [
+    {
+      "i": 0,
+      "j": 1,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 4,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 6,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 8,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 4,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 7,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 8,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 2,
+      "j": 4,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 2,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 2,
+      "j": 7,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 2,
+      "j": 8,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 3,
+      "j": 8,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 4,
+      "j": 8,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 5,
+      "j": 8,
+      "coefficient": "365501/40"
+    }
+  ],
+  "identity_shift": "12924147/100",
+  "identity_in_operator_default": false,
+  "energy_identity": "E_QUBO(x) = identity_shift + <x|H_without_identity|x>",
+  "mapping": "x_i=(1-Z_i)/2; qubit i = variable_order[i]; Qiskit string x[n-1]...x[0]",
+  "pauli_terms_without_identity": [
+    {
+      "pauli": "IIIIIIIIZ",
+      "coefficient": "-4568763/100"
+    },
+    {
+      "pauli": "IIIIIIIZI",
+      "coefficient": "-9512163/200"
+    },
+    {
+      "pauli": "IIIIIIZII",
+      "coefficient": "-5182979/100"
+    },
+    {
+      "pauli": "IIIIIZIII",
+      "coefficient": "-2161329/50"
+    },
+    {
+      "pauli": "IIIIZIIII",
+      "coefficient": "-1084461/25"
+    },
+    {
+      "pauli": "IIIZIIIII",
+      "coefficient": "-4342941/100"
+    },
+    {
+      "pauli": "IIZIIIIII",
+      "coefficient": "-61756/25"
+    },
+    {
+      "pauli": "IZIIIIIII",
+      "coefficient": "-410839/25"
+    },
+    {
+      "pauli": "ZIIIIIIII",
+      "coefficient": "-10905121/200"
+    },
+    {
+      "pauli": "IIIIIIIZZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIIIZIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIIZIIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIZIIIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIZIIIIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIZIIIIIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIIIIIIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIIIZZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIIZIZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIZIIZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIZIIIZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IZIIIIIZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIIIIIZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIIZZII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIZIZII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIZIIZII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IZIIIIZII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIIIIZII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIZZIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIZIZIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIIIZIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIZZIIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIIZIIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIZIIIII",
+      "coefficient": "365501/40"
+    }
+  ]
+}

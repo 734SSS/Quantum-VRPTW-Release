@@ -1,0 +1,605 @@
+{
+  "variable_order": [
+    "move_000",
+    "move_001",
+    "move_002",
+    "move_003",
+    "move_004",
+    "move_005",
+    "move_006",
+    "move_007",
+    "move_008",
+    "move_009",
+    "move_010",
+    "move_011",
+    "move_012",
+    "move_013",
+    "move_014",
+    "move_015"
+  ],
+  "h": [
+    "-8881773/200",
+    "-6140711/100",
+    "-14817449/200",
+    "-12861633/200",
+    "-2137119/50",
+    "-8782501/200",
+    "-13531163/200",
+    "-10240609/100",
+    "-13842837/200",
+    "-14277003/200",
+    "-4152887/50",
+    "-519837/10",
+    "-19635911/200",
+    "-15302041/200",
+    "-6594701/100",
+    "-3303017/50"
+  ],
+  "J": [
+    {
+      "i": 0,
+      "j": 1,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 0,
+      "j": 9,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 0,
+      "j": 12,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 0,
+      "j": 13,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 0,
+      "j": 14,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 0,
+      "j": 15,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 1,
+      "j": 10,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 1,
+      "j": 11,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 1,
+      "j": 12,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 1,
+      "j": 14,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 1,
+      "j": 15,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 2,
+      "j": 4,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 2,
+      "j": 6,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 2,
+      "j": 7,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 2,
+      "j": 10,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 2,
+      "j": 11,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 2,
+      "j": 13,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 3,
+      "j": 6,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 3,
+      "j": 7,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 3,
+      "j": 11,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 3,
+      "j": 13,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 3,
+      "j": 15,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 4,
+      "j": 6,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 4,
+      "j": 7,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 4,
+      "j": 13,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 5,
+      "j": 7,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 5,
+      "j": 8,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 5,
+      "j": 9,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 5,
+      "j": 10,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 5,
+      "j": 12,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 6,
+      "j": 7,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 6,
+      "j": 8,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 6,
+      "j": 13,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 6,
+      "j": 14,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 7,
+      "j": 8,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 7,
+      "j": 9,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 7,
+      "j": 10,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 7,
+      "j": 12,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 7,
+      "j": 13,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 8,
+      "j": 9,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 8,
+      "j": 10,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 8,
+      "j": 12,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 8,
+      "j": 14,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 9,
+      "j": 10,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 9,
+      "j": 12,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 9,
+      "j": 13,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 10,
+      "j": 11,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 10,
+      "j": 12,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 11,
+      "j": 15,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 12,
+      "j": 14,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 12,
+      "j": 15,
+      "coefficient": "2220443/200"
+    },
+    {
+      "i": 14,
+      "j": 15,
+      "coefficient": "2220443/200"
+    }
+  ],
+  "identity_shift": "4726441/10",
+  "identity_in_operator_default": false,
+  "energy_identity": "E_QUBO(x) = identity_shift + <x|H_without_identity|x>",
+  "mapping": "x_i=(1-Z_i)/2; qubit i = variable_order[i]; Qiskit string x[n-1]...x[0]",
+  "pauli_terms_without_identity": [
+    {
+      "pauli": "IIIIIIIIIIIIIIIZ",
+      "coefficient": "-8881773/200"
+    },
+    {
+      "pauli": "IIIIIIIIIIIIIIZI",
+      "coefficient": "-6140711/100"
+    },
+    {
+      "pauli": "IIIIIIIIIIIIIZII",
+      "coefficient": "-14817449/200"
+    },
+    {
+      "pauli": "IIIIIIIIIIIIZIII",
+      "coefficient": "-12861633/200"
+    },
+    {
+      "pauli": "IIIIIIIIIIIZIIII",
+      "coefficient": "-2137119/50"
+    },
+    {
+      "pauli": "IIIIIIIIIIZIIIII",
+      "coefficient": "-8782501/200"
+    },
+    {
+      "pauli": "IIIIIIIIIZIIIIII",
+      "coefficient": "-13531163/200"
+    },
+    {
+      "pauli": "IIIIIIIIZIIIIIII",
+      "coefficient": "-10240609/100"
+    },
+    {
+      "pauli": "IIIIIIIZIIIIIIII",
+      "coefficient": "-13842837/200"
+    },
+    {
+      "pauli": "IIIIIIZIIIIIIIII",
+      "coefficient": "-14277003/200"
+    },
+    {
+      "pauli": "IIIIIZIIIIIIIIII",
+      "coefficient": "-4152887/50"
+    },
+    {
+      "pauli": "IIIIZIIIIIIIIIII",
+      "coefficient": "-519837/10"
+    },
+    {
+      "pauli": "IIIZIIIIIIIIIIII",
+      "coefficient": "-19635911/200"
+    },
+    {
+      "pauli": "IIZIIIIIIIIIIIII",
+      "coefficient": "-15302041/200"
+    },
+    {
+      "pauli": "IZIIIIIIIIIIIIII",
+      "coefficient": "-6594701/100"
+    },
+    {
+      "pauli": "ZIIIIIIIIIIIIIII",
+      "coefficient": "-3303017/50"
+    },
+    {
+      "pauli": "IIIIIIIIIIIIIIZZ",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIZIIIIIIIIZ",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIZIIIIIIIIIIIZ",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIZIIIIIIIIIIIIZ",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IZIIIIIIIIIIIIIZ",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "ZIIIIIIIIIIIIIIZ",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIIIIIIZZI",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIZIIIIIIIIZI",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIZIIIIIIIIIZI",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIZIIIIIIIIIIZI",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IZIIIIIIIIIIIIZI",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "ZIIIIIIIIIIIIIZI",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIIIIIZZII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIIIIZIZII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIIZIIIZII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIZIIIIZII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIZIIIIIIIZII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIZIIIIIIIIZII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIZIIIIIIIIIIZII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIIIIZZIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIIZIIZIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIZIIIZIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIZIIIIIIIZIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIZIIIIIIIIIZIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "ZIIIIIIIIIIIZIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIIZIZIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIZIIZIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIZIIIIIIIIZIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIZIZIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIZIIZIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIZIIIZIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIZIIIIZIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIZIIIIIIZIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIIZZIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIZIZIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIZIIIIIIZIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IZIIIIIIIZIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIIZZIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIZIZIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIZIIZIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIZIIIIZIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIZIIIIIZIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIIZZIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIZIZIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIZIIIZIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IZIIIIIZIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIIZZIIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIZIIZIIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIZIIIZIIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIIZZIIIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IIIZIZIIIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "ZIIIZIIIIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "IZIZIIIIIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "ZIIZIIIIIIIIIIII",
+      "coefficient": "2220443/200"
+    },
+    {
+      "pauli": "ZZIIIIIIIIIIIIII",
+      "coefficient": "2220443/200"
+    }
+  ]
+}

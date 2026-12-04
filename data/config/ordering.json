@@ -1,0 +1,16 @@
+{
+  "ortools_seconds_per_attempt": 8,
+  "ortools_strategies": ["PARALLEL_CHEAPEST_INSERTION", "PATH_CHEAPEST_ARC"],
+  "sa_seeds": [42, 43],
+  "sa_reads": 32,
+  "sa_sweeps": 3000,
+  "full_time_reads": 2,
+  "full_time_sweeps": 200,
+  "distance_scale_ticks": 10000000,
+  "position_penalty": 1000,
+  "backhaul_penalty": 1000,
+  "time_penalty": 1000,
+  "and_penalty": 1000000,
+  "vehicle_timeout_seconds": 20,
+  "external_suite_seconds": 240
+}

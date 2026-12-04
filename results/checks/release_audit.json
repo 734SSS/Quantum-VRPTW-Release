@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "files": 179,
+  "bytes": 1043807,
+  "git_history_present": false,
+  "secret_or_personal_findings": [],
+  "manifest_errors": [],
+  "large_files_over_1MiB": [],
+  "max_file": {
+    "path": "results/summary/qaoa_records.csv",
+    "bytes": 246138
+  },
+  "code_license_selected": false,
+  "dataset_license": "CC0-1.0",
+  "network_actions_performed": false,
+  "upload_file_count": 179,
+  "git_listing_uses_external_empty_index": true,
+  "git_push_performed": false,
+  "github_deletion_performed": false
+}

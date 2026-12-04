@@ -1,0 +1,234 @@
+[
+  {
+    "module": "quantum_vrptw.assignment",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.assignment.bqm",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.assignment.compatibility",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.assignment.data",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.assignment.initialization",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.assignment.local_search",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.assignment.sample",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.assignment.validator",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.cli",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.core",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.core.data_loader",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.core.reporting",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.core.route_validator",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.io",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.ordering",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.ordering.common",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.ordering.exact_reference",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.ordering.fixed_ortools",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.ordering.qubo",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.paths",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.qaoa",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.qaoa.circuits",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.qaoa.ising",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.qaoa.model",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.qaoa.training",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.reference",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.reference.diagnostics",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.reference.model",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.reference.solve",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.bridge",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.bridge46",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.bridge51",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.candidate_pool",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.compat_common",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.compat_previous",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.construction",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.construction.decision",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.construction.planner",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.construction.repair",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.construction.state",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.global51",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.old_moves",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.pool46",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.pool51",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.selection44",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.selection51",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.simulation",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.window46",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.rolling_horizon.window51",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.validation",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.validation.independent",
+    "passed": true
+  },
+  {
+    "module": "quantum_vrptw.validation.raw_csv_validator",
+    "passed": true
+  },
+  {
+    "module": "dashboard.project_data",
+    "passed": true
+  },
+  {
+    "module": "dashboard.charts",
+    "passed": true
+  },
+  {
+    "module": "dashboard.qubo_core",
+    "passed": true
+  },
+  {
+    "module": "dashboard.operations",
+    "passed": true
+  },
+  {
+    "module": "dashboard.app",
+    "passed": true
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "valid": true,
+  "checks": {
+    "input_alignment": {
+      "passed": true,
+      "violations": []
+    },
+    "coverage": {
+      "passed": true,
+      "violations": []
+    },
+    "vehicles": {
+      "passed": true,
+      "violations": []
+    },
+    "depot": {
+      "passed": true,
+      "violations": []
+    },
+    "capacity": {
+      "passed": true,
+      "violations": []
+    },
+    "backhaul": {
+      "passed": true,
+      "violations": []
+    },
+    "time_windows": {
+      "passed": true,
+      "violations": []
+    },
+    "shift": {
+      "passed": true,
+      "violations": []
+    },
+    "published_values": {
+      "passed": true,
+      "violations": []
+    },
+    "published_schedule": {
+      "passed": true,
+      "violations": []
+    },
+    "distance": {
+      "passed": true,
+      "violations": []
+    },
+    "integrity": {
+      "passed": true,
+      "violations": []
+    }
+  },
+  "violation_count": 0,
+  "visited_customers": 47,
+  "unique_customers": 47,
+  "active_vehicles": 5,
+  "total_distance_metres": "682219.18",
+  "total_distance_km": "682.21918",
+  "original_alignment_verified": true,
+  "basis": "original_CSV_values",
+  "schedule_convention": "Departure08:00; earliest service max(arrival,Arr); waiting allowed; Due bounds service START inclusive; shift08-16.",
+  "python": "3.13.15",
+  "seconds": 0.031545700039714575,
+  "optimization_executed": false,
+  "original_data_required": true
+}

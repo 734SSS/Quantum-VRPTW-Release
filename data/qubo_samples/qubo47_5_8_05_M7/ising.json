@@ -1,0 +1,245 @@
+{
+  "variable_order": [
+    "move_000",
+    "move_001",
+    "move_002",
+    "move_003",
+    "move_004",
+    "move_005",
+    "move_006"
+  ],
+  "h": [
+    "-7310021/200",
+    "-8537159/200",
+    "-8538453/200",
+    "-2161329/50",
+    "-8675687/200",
+    "-1084461/25",
+    "-4342941/100"
+  ],
+  "J": [
+    {
+      "i": 0,
+      "j": 1,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 4,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 0,
+      "j": 6,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 4,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 1,
+      "j": 6,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 2,
+      "j": 4,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 2,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 2,
+      "j": 6,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 3,
+      "j": 6,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 4,
+      "j": 6,
+      "coefficient": "365501/40"
+    },
+    {
+      "i": 5,
+      "j": 6,
+      "coefficient": "365501/40"
+    }
+  ],
+  "identity_shift": "20690601/200",
+  "identity_in_operator_default": false,
+  "energy_identity": "E_QUBO(x) = identity_shift + <x|H_without_identity|x>",
+  "mapping": "x_i=(1-Z_i)/2; qubit i = variable_order[i]; Qiskit string x[n-1]...x[0]",
+  "pauli_terms_without_identity": [
+    {
+      "pauli": "IIIIIIZ",
+      "coefficient": "-7310021/200"
+    },
+    {
+      "pauli": "IIIIIZI",
+      "coefficient": "-8537159/200"
+    },
+    {
+      "pauli": "IIIIZII",
+      "coefficient": "-8538453/200"
+    },
+    {
+      "pauli": "IIIZIII",
+      "coefficient": "-2161329/50"
+    },
+    {
+      "pauli": "IIZIIII",
+      "coefficient": "-8675687/200"
+    },
+    {
+      "pauli": "IZIIIII",
+      "coefficient": "-1084461/25"
+    },
+    {
+      "pauli": "ZIIIIII",
+      "coefficient": "-4342941/100"
+    },
+    {
+      "pauli": "IIIIIZZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIZIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIZIIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIZIIIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IZIIIIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIIIIZ",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIIZZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIZIZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIZIIZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IZIIIZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIIIZI",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIIZZII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIZIZII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IZIIZII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIIZII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IIZZIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IZIZIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIIZIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "IZZIIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZIZIIII",
+      "coefficient": "365501/40"
+    },
+    {
+      "pauli": "ZZIIIII",
+      "coefficient": "365501/40"
+    }
+  ]
+}

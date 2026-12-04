@@ -1,0 +1,179 @@
+{
+  "global_search": {
+    "seconds": 30,
+    "evaluation_limit": 2000000,
+    "iterations": 2000,
+    "destroy_sizes": [
+      0,
+      4,
+      8,
+      12,
+      20,
+      32,
+      47
+    ],
+    "noise_km": [
+      0,
+      0.5,
+      1.5
+    ],
+    "temperature_start_km": 6,
+    "temperature_end_km": 0.1,
+    "polish_passes": 3,
+    "failure_examples": 30
+  },
+  "donors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "parallel_workers": 3,
+  "global_master_seconds": 900,
+  "worker_grace_seconds": 8,
+  "RSS_MiB": 512,
+  "rolling": {
+    "H_seconds": 3000,
+    "cap": 28,
+    "overlap": "0.5",
+    "membership": "current",
+    "cross_boundary": true,
+    "passes": 3,
+    "trial_seconds": 25,
+    "engines": [
+      "greedy",
+      "exact",
+      "SA"
+    ],
+    "SA_reads": 64,
+    "SA_sweeps": 2000
+  },
+  "rolling_master_seconds": 1200,
+  "initial_km": 683.5206,
+  "reference_km": 668.47715,
+  "ORTools_routes_or_library_used": false,
+  "frozen_motion_config": {
+    "H_seconds": 1500,
+    "step_seconds": 750,
+    "max_passes": 3,
+    "caps": [
+      3,
+      8,
+      12,
+      16
+    ],
+    "selectors": [
+      "gain",
+      "coverage"
+    ],
+    "seeds": [
+      42,
+      43
+    ],
+    "SA": {
+      "reads": 16,
+      "sweeps": 1000
+    },
+    "trial_seconds": 45,
+    "external_suite_seconds": 900,
+    "max_2opt_length": 6,
+    "block_lengths": [
+      2,
+      3
+    ],
+    "exchange_max_length": 3,
+    "tail_max_length": 12,
+    "region_size": 3,
+    "small_clean_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      13,
+      18,
+      28,
+      29
+    ],
+    "raw_distance": "data/original/real_case_distance_matrix.csv"
+  },
+  "acceptance": "Only full raw-valid plans strictly shorter than common683.52060km. Closed donor cannot reopen in elimination RH; remaining5 available, fewer allowed.",
+  "role": "Pure classical global LNS generation shared across subsequent engines; QUBO acts only on rolling local move batches. No QAOA.",
+  "final_result": {
+    "distance_km": "682.21918",
+    "active_vehicles": 5,
+    "customers": 47
+  },
+  "validation_assumptions": {
+    "capacity_lbs": 37000,
+    "shift_start": "08:00",
+    "shift_end": "16:00",
+    "window_bounds": "inclusive service-start",
+    "distance_units": "metres",
+    "time_units": "seconds after08:00",
+    "internal_scale": 100
+  },
+  "provenance": {
+    "stage": "5.1",
+    "winner": "donor4_seed42_exact",
+    "global_donor": 4,
+    "global_seed": 42,
+    "winning_iteration": 130,
+    "replay_prefix_iterations": 131,
+    "nominal_cooling_iterations": 2000,
+    "winning_RH_calls": 0,
+    "winning_QUBO_gain_km": 0,
+    "source": "Classical global destroy-and-repair, unchanged by RH; no OR-Tools routes or library",
+    "original_source_manifest": {
+      "analyze51.py": "12163ca5647e5a7ac3f396eb42fd721052fc5258f36be5a53168ba32e0cf7b58",
+      "audit51.py": "ad137ef403d4cfad743b915f3388df0af4f638eb9be1b8be2594cd77871aac33",
+      "bridge51.py": "909fd1f6fd0598345f2bb2ebd2e6384a4ef08edbca8d78038b0787be45deebe8",
+      "config.json": "0be03b1e78a50d214311bf434cb2f0032364fe34ab816983840921421a4ae0ed",
+      "finalize51.py": "f00757bf60b67949228aa717309bf2cc41c78fd053a087900645f04beb0ded2f",
+      "global51.py": "21d9b0414eeaf801f93c69713e941c0fcde41b643fe979661e71126e8e3ba3da",
+      "pilot51.py": "389d83befac6ab1a43a8bf929a6f10fbb8aedc41ed40b2662e2629679f4da01d",
+      "pool51.py": "ad53701c7aae5a801bfcce1733a73b604b0db273fbcc4494909f99f01ad92dfb",
+      "README_TR.txt": "cec370a247843cf4117438311f62de0139ac2c4ccd527a18914853a0d3289e9c",
+      "register51.py": "722657a975afb513136b10e567225a994349538fc876984fa2c345d818ab2d9b",
+      "replay51.py": "e9168f80ebb7c8294d681765525ba1ffb2e56803fff52de6ed8f745478bd3269",
+      "report51.py": "4201837020f857de518942a3efb9c99f63ce047dbabba6af9ca09fb58719d084",
+      "requirements_locked.txt": "0be67f8d316068f43beed9686e6c327078e28c89fb4e2ddf67cdd1c3bb808b0f",
+      "run_global51.py": "5750573c0ff90bde66f4db6cf91ba63d9db34864d642e98e96313d86eae37e95",
+      "run_windows51.py": "6b4bb4dec2e74460ee32d2dc6e84389fffd87a166835514451530263e60c7448",
+      "selection51.py": "442dba5e42ef99abb4ae022e0eaff98ace8b207443cb6817f03450cef5daafb7",
+      "solve51.py": "a758f1ca1525fa687ea9d1cca012ac3e37f080daab306952a3e5888995988657",
+      "summarize51.py": "8ef531b23b1c5179c6c9c0d49acc3054aeecf930589acb49ff36669ecd34a449",
+      "test51.py": "6d6133bac2c868cab470370a959e308f18e6e316b7c998d5c69d1bd664705274",
+      "window51.py": "24c68692d07d4857aa2bbdef6059c981cd18a275a990f14dbb408dec2e73fb18",
+      "window_worker51.py": "db40009f0c9ab0f5e5037651528287c7e98107f2a6554982360c8e6e1681b0d0",
+      "worker51.py": "f3981ebe1159048ed97d538e15a17c6286e419d5fa5aa11521a0e9cf4b195aab"
+    }
+  },
+  "input_hashes": {
+    "clean": {
+      "customers_clean.csv": "a49c25184a2a35cda086a19bf499cdcf306b2a56e484eb9e152dea1e34173921",
+      "distance_clean.csv": "568ecf0e75d86094ff323b65cd6c3c19fa5f0ed2ef26e6922bb149d97e16caeb",
+      "node_id_mapping.csv": "a1725c3ea6dd535298a7fc5da4061e94d15d2ebcf715ac9d046a4b603bd1eeee",
+      "time_clean.csv": "c645fb65c3946b01bf213336b8d878ff29b7121503f6da86a9f5d022e30bfe83"
+    },
+    "original": {
+      "real_case_distance_matrix.csv": "a831d6a31d0d0bdedfc1715d71e1d764d331e2b62ed69d2b8f04f2cd7257d2db",
+      "real_case_time_matrix.csv": "c57f9791f61bc14248f895fb8e40cffd2d32dd8961786d8fa0d04299b0557964",
+      "Section3_real_case_data.csv": "d24e157f42310f900e59827aa0ada4e0bfc8e9ab2b32f4e02cc80d02e6c907a8"
+    },
+    "published": {
+      "routes.csv": "e243d0be0ddc236157c6bdb348ac9d32cc17920dff64a23a9f09389b7c370da3",
+      "customer_schedule_load_validation.csv": "2273fd0298226fcae453ea578567115cc7c859191a0867e078130e726d34a42b"
+    }
+  }
+}

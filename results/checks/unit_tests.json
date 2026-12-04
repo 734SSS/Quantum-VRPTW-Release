@@ -1,0 +1,32 @@
+{
+  "tests": 20,
+  "seconds": 65.024,
+  "passed": true,
+  "cases": [
+    "test_all_nine_views",
+    "test_failed_command_never_green",
+    "test_real_verify_and_demo_buttons",
+    "test_widgets_and_presentation_navigation",
+    "test_dataset_license_is_separate",
+    "test_lossless_preprocessing_and_no_overwrite",
+    "test_raw_final_independent_audit",
+    "test_start_plan_and_global_evaluator",
+    "test_validator_detects_backhaul_violation",
+    "test_validator_recomputes_capacity_and_detects_missing_visit",
+    "test_assignment_energy_and_independent_pairs",
+    "test_exact_slack_full_range",
+    "test_full_time_route_encoding",
+    "test_ordering_512_states_and_explicit_time_separation",
+    "test_qaoa_circuit_statevector_normalization",
+    "test_real_corpus_all_energy_identities_and_optimum_routes",
+    "test_reference_has_optional_seven_vehicles_and_no_fixed_cost",
+    "test_same_pool_three_selectors",
+    "test_all_package_imports",
+    "test_no_archives_git_or_personal_paths"
+  ],
+  "notes": [
+    "Streamlit bare-mode ScriptRunContext warnings are test context messages",
+    "Qiskit text drawer selected UTF-8 for cp1254 console",
+    "OR-Tools SWIG deprecation warnings; no failing tests"
+  ]
+}

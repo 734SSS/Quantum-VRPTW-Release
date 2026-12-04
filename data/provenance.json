@@ -1,0 +1,36 @@
+{
+  "dataset_title": "Routing short-haul trucks under the uncertainties of travel time and service time",
+  "doi": "10.5061/dryad.6hdr7srbv",
+  "dataset_url": "https://doi.org/10.5061/dryad.6hdr7srbv",
+  "metadata_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.6hdr7srbv",
+  "publication_date": "2025-07-02",
+  "version_id": 373703,
+  "license_spdx": "CC0-1.0",
+  "license_url": "https://spdx.org/licenses/CC0-1.0.html",
+  "citation": "Peng, Dongbo; Boriboonsomsin, Kanok; Barth, Matthew (2025). Routing short-haul trucks under the uncertainties of travel time and service time. Dryad. https://doi.org/10.5061/dryad.6hdr7srbv",
+  "author_mirror_repository": "https://github.com/pengdongbo/New-benchmark-EVRPBTW-dataset",
+  "author_mirror_commit": "0e162c8acdd74876ba16ed83539e800e574de034",
+  "readme_sha256_matches_published_dryad_digest": true,
+  "published_dryad_readme_sha256": "d6a7b23413026199213e4561fc07ccbc4c2a992e99a3ae0674bdab5cd6ec5ed1",
+  "published_dryad_real_case_zip_sha256": "157b05582281337fdd12c7698d794cf509ddaf7c42282ff4d755430db4b5abf3",
+  "csv_verification": [
+    {
+      "file": "Section3_real_case_data.csv",
+      "sha256": "d24e157f42310f900e59827aa0ada4e0bfc8e9ab2b32f4e02cc80d02e6c907a8",
+      "byte_identical_to_pinned_author_mirror": true
+    },
+    {
+      "file": "real_case_distance_matrix.csv",
+      "sha256": "a831d6a31d0d0bdedfc1715d71e1d764d331e2b62ed69d2b8f04f2cd7257d2db",
+      "byte_identical_to_pinned_author_mirror": true
+    },
+    {
+      "file": "real_case_time_matrix.csv",
+      "sha256": "c57f9791f61bc14248f895fb8e40cffd2d32dd8961786d8fa0d04299b0557964",
+      "byte_identical_to_pinned_author_mirror": true
+    }
+  ],
+  "checked": "2026-12-03",
+  "download_limitations": "Direct Dryad ZIP request returned HTTP 403; API download returned HTTP 401. The ZIP was not downloaded/claimed byte-verified. All three CSVs were independently downloaded from the author mirror and matched local original bytes; the original source README also matches Dryad published SHA-256.",
+  "redistribution_basis": "The matching named dataset is declared CC0-1.0 by Dryad. Retain citation and this identity evidence. Do not substitute the related MIT repository with different customer windows."
+}

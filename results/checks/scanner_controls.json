@@ -1,0 +1,18 @@
+[
+  {
+    "case": "operator_code",
+    "passed": true
+  },
+  {
+    "case": "email_literal",
+    "passed": true
+  },
+  {
+    "case": "personal_path",
+    "passed": true
+  },
+  {
+    "case": "token_literal",
+    "passed": true
+  }
+]

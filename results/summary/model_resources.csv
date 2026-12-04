@@ -1,0 +1,13 @@
+﻿stage,scope,variables,assignment,slack_aux,calls,note
+3A/3A.1,single full assignment BQM,553,329,224,See retained SA comparison; no deduplicated project total,15498 quadratic terms; not QAOA qubits
+3B,largest individual full-time ordering BQM,1471,81,1390,per-vehicle result table,6503 bits sequential total;7056 with assignment inventory
+4.1,original recorded SA cohort,44,,0,81,22 suboptimal same-state decisions
+4.2,controlled SA cohort10runs,46,,0,146 decision states; native retries not deduplicated,"exact matching170 actor decisions,0 live BQM; shadow calls separate"
+4.3,full improvement corpus,3,,0,evidence/rolling_4_3_comparison.csv,Not total across later repeated archives
+4.4,expanded improvement corpus,10,,0,actor_QUBO_calls_total and diagnostic_QUBO_calls_total distinct,candidate cap16 not actual observed16
+4.6/4.7,frozen source decisions / 2x2 experiment respectively,16,,0,1023 source records / 546 2x2 decision calls,Different scopes; do not sum as same suite
+4.8,static records,16,,0,626 records =248 QAOA training +342 fixed-angle +36 controls,"16139 objective eval;16635 circuit executions;698s descriptive sum,not wall"
+4.8,three route integrations,16,,0,63,21 per p; not636 independent problem instances
+5.0,route-column QUBO,31,,0,column_qubo_comparison in original archive,Macro QUBO max4; small-window max16 is not whole-project maximum
+5.1,57 rolling trials,3,,0,25,actor greedy9/exact8/SA8; each25 also shadow-tested; winner0
+5.2/review,verification only,0,,0,0,No new optimization; project-wide deduplicated grand total not recorded

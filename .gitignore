@@ -1,0 +1,24 @@
+# Environments, compiled Python and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+# New local runs and temporary output; retained results/ summaries are intentional
+runs/
+*.log
+*.tmp
+# Local credentials and editor/machine files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

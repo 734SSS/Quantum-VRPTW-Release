@@ -1,0 +1,20 @@
+{
+  "python": "3.13.15",
+  "platform": "win32",
+  "libraries": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "dimod": "0.12.23",
+    "dwave-samplers": "1.9.0",
+    "ortools": "9.15.6755",
+    "qiskit": "2.6.2",
+    "qiskit-aer": "0.18.4",
+    "qiskit-algorithms": "0.4.0",
+    "streamlit": "1.68.0",
+    "plotly": "7.2.0"
+  },
+  "fresh_virtual_environment": true,
+  "environment_included_in_release": false,
+  "pip_check_passed": true
+}

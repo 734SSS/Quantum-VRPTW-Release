@@ -1,0 +1,49 @@
+{
+  "variable_order": [
+    "move_000",
+    "move_001",
+    "move_002",
+    "move_003"
+  ],
+  "linear": {
+    "move_000": "-173409/50",
+    "move_001": "-38779/20",
+    "move_002": "-47721/50",
+    "move_003": "-47329/100"
+  },
+  "quadratic": [
+    {
+      "u": "move_000",
+      "v": "move_001",
+      "coefficient": "346819/100"
+    },
+    {
+      "u": "move_000",
+      "v": "move_002",
+      "coefficient": "346819/100"
+    },
+    {
+      "u": "move_000",
+      "v": "move_003",
+      "coefficient": "346819/100"
+    },
+    {
+      "u": "move_001",
+      "v": "move_002",
+      "coefficient": "346819/100"
+    },
+    {
+      "u": "move_001",
+      "v": "move_003",
+      "coefficient": "346819/100"
+    },
+    {
+      "u": "move_002",
+      "v": "move_003",
+      "coefficient": "346819/100"
+    }
+  ],
+  "offset": "0",
+  "convention": "Upper-triangular unordered pairs counted ONCE",
+  "units": "metres of local distance-change energy including conflict penalty"
+}

@@ -1,0 +1,16 @@
+{
+  "variable_order": [
+    "move_000",
+    "move_001",
+    "move_002"
+  ],
+  "linear": {
+    "move_000": "-1005969/50",
+    "move_001": "-498386/25",
+    "move_002": "-1333457/100"
+  },
+  "quadratic": [],
+  "offset": "0",
+  "convention": "Upper-triangular unordered pairs counted ONCE",
+  "units": "metres of local distance-change energy including conflict penalty"
+}
