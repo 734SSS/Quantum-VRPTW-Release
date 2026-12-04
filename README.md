@@ -192,7 +192,7 @@ python -B scripts/download_data.py --output runs/source_download
 
 The downloader pins revision and SHA values, skips verified existing files and refuses mismatched overwrites. It retrieves only the three CSVs. No ZIP or paper is downloaded into the release.
 
-**Project software license has not been selected.** See [LICENSE_STATUS.md](LICENSE_STATUS.md). Dataset CC0 permission must not be presented as a project-code license. Third-party dependencies retain their own licenses.
+**Project software is licensed under the MIT License.** See [LICENSE](LICENSE) and [LICENSE_STATUS.md](LICENSE_STATUS.md). The dataset remains separately licensed under CC0-1.0; third-party dependencies retain their own licenses.
 
 ## Tests and release audit
 
