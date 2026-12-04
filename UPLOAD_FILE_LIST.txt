@@ -2,6 +2,7 @@
 .gitignore
 BASLAT.bat
 KURULUM.bat
+LICENSE
 LICENSE_STATUS.md
 PORTING_NOTES.md
 README.md
